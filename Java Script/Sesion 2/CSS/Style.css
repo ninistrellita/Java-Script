@@ -1,0 +1,72 @@
+header {
+    background-color: #ff41b6;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-radius: 50px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+}
+
+#boton {
+    background-color: #ff41b6; 
+    border: none;
+    color: white;
+    padding: 15px 32px;
+    text-align: center;
+    text-decoration: none;
+    font-size: 20px;
+    cursor: pointer;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+}
+
+#boton:hover {
+    background-color: #771d55;
+    transform: scale(1.1);
+}
+
+#titulo{
+    text-align: center;
+    font-size: 36px;
+    color: #ff41b6;
+}
+
+input {
+    border-radius: 20px;
+    padding: 10px;
+    border-color: #ff41b6;
+}
+
+button {
+    border-radius: 20px;
+    border: none;
+    background-color: #ff41b6;
+    padding: 10px 20px;
+}
+
+h2 {
+    color: #ff41b6;
+
+}
+
+.saludo {
+    text-align: center;
+}
+
+.cambiar {
+    text-align: center;
+}
+
+.mensaje-estilizado {
+    color: #ff3399;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+

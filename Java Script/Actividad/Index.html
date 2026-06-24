@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Interactivo de Productos</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Panel de Control de Productos</h1>
+        <p>Laboratorio: Manipulación del DOM y Eventos</p>
+    </header>
+
+    <main class="contenedor-principal">
+        
+        <section class="panel-control">
+            <div class="bloque-estado">
+                <p id="mensaje-estado">Selecciona un producto para comenzar.</p>
+            </div>
+            
+            <div class="bloque-botones">
+                <button id="btn-guardar" disabled>Guardar selección</button>
+                <button id="btn-alternar-destacado" id="btn-destacar">Alternar destacado</button>
+                <button id="btn-limpiar">Limpiar selección</button>
+            </div>
+        </section>
+
+        <section class="grid-productos">
+            
+            <div class="tarjeta-producto" data-nombre="Laptop Gamer Pro">
+                <div class="imagen-placeholder">💻</div>
+                <h3>Laptop Gamer Pro</h3>
+                <p class="precio">$1,200 USD</p>
+                <p class="descripcion">Procesador de última generación y gráficos dedicados.</p>
+            </div>
+
+            <div class="tarjeta-producto" data-nombre="Auriculares Bluetooth Wireless">
+                <div class="imagen-placeholder">🎧</div>
+                <h3>Auriculares Bluetooth</h3>
+                <p class="precio">$150 USD</p>
+                <p class="descripcion">Cancelación de ruido activa y 30 horas de batería.</p>
+            </div>
+
+            <div class="tarjeta-producto" data-nombre="Teclado Mecánico RGB">
+                <div class="imagen-placeholder">⌨️</div>
+                <h3>Teclado Mecánico RGB</h3>
+                <p class="precio">$95 USD</p>
+                <p class="descripcion">Switches del color de tu preferencia y respuesta ultra rápida.</p>
+            </div>
+
+            <div class="tarjeta-producto agotado" data-nombre="Monitor UltraWide 34'">
+                <div class="imagen-placeholder">🖥️</div>
+                <h3>Monitor UltraWide 34"</h3>
+                <p class="precio">Agotado</p>
+                <p class="descripcion">Resolución 2K con tasa de refresco de 144Hz.</p>
+                <span class="etiqueta-agotado">No disponible</span>
+            </div>
+
+        </section>
+    </main>
+
+    <script src="JS/Main.js"></script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+body {
+    background-color: #fce2f3;
+    font-style: italic;
+}
+
+header {
+    text-align: center;
+    color: #ffffff;
+    background-color: #ff3dbb;
+    padding: 15px;
+    border-radius: 50px;
+}

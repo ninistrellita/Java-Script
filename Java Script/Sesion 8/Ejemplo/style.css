@@ -1,0 +1,43 @@
+/* Reseteo básico para limpiar márgenes y ocupar el 100% de la pantalla */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center; /* Centrado horizontal */
+    align-items: center;     /* Centrado vertical */
+    background-color: #f4f7f6; /* Un color de fondo suave inicial */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    transition: background-color 0.4s ease; /* Transición suave para cuando uses tu JS */
+  }
+  
+  /* Diseño elegante para el botón */
+  #changeColorButton {
+    padding: 15px 30px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    background-color: #007bff; /* Azul moderno */
+    border: none;
+    border-radius: 8px; /* Bordes redondeados */
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Sombra sutil para darle profundidad */
+    transition: all 0.3s ease; /* Animación para los efectos de hover */
+  }
+  
+  /* Efecto al pasar el cursor por encima */
+  #changeColorButton:hover {
+    background-color: #0056b3; /* Un azul más oscuro */
+    transform: translateY(-2px); /* Eleva el botón ligeramente */
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15); /* Aumenta la sombra */
+  }
+  
+  /* Efecto al hacer clic */
+  #changeColorButton:active {
+    transform: translateY(0); /* Vuelve a su posición original */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  }

@@ -1,0 +1,232 @@
+/* ==========================================
+   TOKYO GHOUL THEME - STYLE.CSS
+   ========================================== */
+
+/* Importar una fuente urbana y moderna */
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Roboto:wght@300;500&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Fondo general: Oscuro y misterioso */
+body {
+    background-color: #0b0b0b;
+    background-image: 
+        linear-gradient(rgba(11, 11, 11, 0.85), rgba(11, 11, 11, 0.95)),
+        url('https://4kwallpapers.com/images/walls/thumbs_2t/10596.png'); /* Fondo de Tokio de noche */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    color: #e0e0e0;
+    font-family: 'Roboto', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Encabezado: Estilo Máscara de Kaneki / CCG */
+header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 20px;
+    border-bottom: 3px solid #990000; /* Rojo Ghoul */
+    width: 100%;
+    max-width: 600px;
+}
+
+header h1 {
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2.5rem;
+    color: #ffffff;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    text-shadow: 0 0 10px #ff0000, 0 0 20px #990000; /* Resplandor rojo (Ojo Ghoul) */
+}
+
+/* Contenedor de Botones */
+.botones {
+    background: rgba(20, 20, 20, 0.85);
+    border: 1px solid #333;
+    border-radius: 8px;
+    padding: 30px;
+    width: 90%;
+    max-width: 450px;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.7);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Botones: Estilo Kagune / Desatado */
+button {
+    background: #1a1a1a;
+    color: #ffffff;
+    border: 2px solid #990000;
+    padding: 12px 20px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: all 0.3s ease-in-out;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Efecto Hover: El poder despierta */
+button:hover {
+    background: #990000;
+    color: #fff;
+    box-shadow: 0 0 15px #ff0000;
+    transform: scale(1.03);
+}
+
+/* Efecto Click */
+button:active {
+    transform: scale(0.98);
+}
+
+/* Párrafos de mensaje (Resultados de JavaScript) */
+p {
+    font-size: 1rem;
+    color: #a0a0a0;
+    text-align: center;
+    min-height: 24px; /* Evita que el contenedor salte cuando aparece el texto */
+    font-style: italic;
+    transition: color 0.3s ease;
+}
+
+/* Cuando el texto se activa por JS, puedes añadirle dinamismo */
+p:not(:empty) {
+    color: #ff3333;
+    text-shadow: 0 0 5px rgba(255, 51, 51, 0.5);
+    font-weight: bold;
+}
+
+/* ==========================================
+   ESTILOS TEMÁTICOS PARA EL FORMULARIO Y LA LISTA
+   ========================================== */
+
+/* Contenedor principal de la sección (estilo tarjeta/panel) */
+section {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #000000;
+    border: 1px solid #ff3333;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+/* Estilos del Formulario */
+#formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 35px;
+}
+
+/* Inputs con estilo limpio y técnico */
+#formulario input {
+    padding: 10px 14px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: #ffcfcf;
+    color: #334155;
+    outline: none;
+    transition: all 0.2s ease;
+}
+
+/* Enfoque del input (hace juego con botones activos de JS) */
+#formulario input:focus {
+    background-color: #ffffff;
+    border-color: #64748b;
+    box-shadow: 0 0 0 3px rgba(100, 116, 139, 0.15);
+}
+
+/* Botón Enviar (Mismo estilo sobrio de los botones de Sesión) */
+#formulario button[type="submit"] {
+    background-color: #f11313;
+    color: #ffffff;
+    border: none;
+    padding: 12px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+/* Hover del botón */
+#formulario button[type="submit"]:hover {
+    background-color: #b80000;
+}
+
+/* Click en el botón */
+#formulario button[type="submit"]:active {
+    transform: scale(0.99);
+}
+
+/* ==========================================
+   LISTA DE USUARIOS (Estilo Consola / Registro)
+   ========================================== */
+
+/* Título de la sección de registros */
+div h2 {
+    color: #ffffff;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+/* Contenedor de la lista */
+#listaUsuarios {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Cada usuario registrado (simula una línea de log/consola) */
+#listaUsuarios li {
+    background-color: #f1f5f9;
+    border: 1px solid #e2e8f0;
+    padding: 10px 15px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-family: monospace; /* Fuente monospace para que parezca registro de código */
+    color: #475569;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    animation: aparecer 0.25s ease-out;
+}
+
+/* Pequeño detalle visual de éxito para los usuarios que entran */
+#listaUsuarios li::before {
+    content: "❯";
+    color: #64748b;
+    margin-right: 8px;
+    font-weight: bold;
+}
+
+/* Animación de entrada */
+@keyframes aparecer {
+    from {
+        opacity: 0;
+        transform: translateY(-3px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
