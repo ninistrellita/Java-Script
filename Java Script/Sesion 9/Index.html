@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sesion 9</title>
+    <link rel="stylesheet" href="CSS/Style.css">
+</head>
+<body>
+    <header>
+        <h1>Ejemplo de web componet</h1>
+        <h2>
+            <mi-saludo></mi-saludo>
+        </h2>
+    </header>
+    
+    <section>
+        <tarjeta-perfil></tarjeta-perfil>
+      </section>
+
+      <section>
+        <h2>Ejemplo de Shadow DOM</h2>
+        <p>Este párrafo está fuera del componente.</p>
+        <shadow-tarjeta></shadow-tarjeta>
+    </section>
+    
+    <template id="template-producto">
+        <article class="card">
+          <h3 class="nombre"></h3>
+          <p class="precio"></p>
+        </article>
+    </template>
+
+    <section id="contenedor-productos">
+        <h2>Ejemplo con template HTML</h2>
+    </section>
+
+    <script src="JS/Main.js"></script>
+</body>
+</html>
