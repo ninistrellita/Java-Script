@@ -1,0 +1,246 @@
+/* ==========================================
+   CONFIGURACIÓN GENERAL & PALETA PASTEL
+   ========================================== */
+   :root {
+    --bg-color: #fff5f6;       /* Fondo general ultra suave */
+    --card-bg: #ffffff;        /* Fondo de tarjetas blanco limpio */
+    --primary-pink: #ffb7c5;   /* Rosa pastel principal */
+    --dark-pink: #f3a0b0;      /* Rosa un poco más oscuro para hovers */
+    --text-color: #5c4a4c;     /* Texto gris/marrón suave (evita el negro puro) */
+    --border-radius: 12px;     /* Bordes redondeados estéticos */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* ==========================================
+   HEADER
+   ========================================== */
+header {
+    margin-top: 40px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+header h1 {
+    font-size: 2.5rem;
+    color: var(--dark-pink);
+    font-weight: 600;
+    letter-spacing: -0.5px;
+}
+
+/* ==========================================
+   CONTENEDOR PRINCIPAL (MAIN / SECTION)
+   ========================================== */
+main {
+    width: 100%;
+    max-width: 500px;
+}
+
+section {
+    background-color: var(--card-bg);
+    padding: 30px;
+    border-radius: var(--border-radius);
+    box-shadow: 0 8px 24px rgba(255, 183, 197, 0.2); /* Sombra rosa sutil */
+    text-align: center;
+    margin-bottom: 25px;
+    border: 1px solid rgba(255, 183, 197, 0.3);
+}
+
+section h2 {
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: var(--text-color);
+}
+
+#mensaje {
+    font-size: 0.95rem;
+    color: #9c888a;
+    margin-top: 15px;
+    font-style: italic;
+}
+
+/* ==========================================
+   BOTÓN COQUETTE / PASTEL
+   ========================================== */
+#boton {
+    background-color: var(--primary-pink);
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 1rem;
+    font-weight: 600;
+    border-radius: 25px; /* Botón bien redondeado */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(255, 183, 197, 0.4);
+}
+
+#boton:hover {
+    background-color: var(--dark-pink);
+    transform: translateY(-2px); /* Efecto flotante */
+    box-shadow: 0 6px 14px rgba(255, 183, 197, 0.6);
+}
+
+#boton:active {
+    transform: translateY(0);
+}
+
+/* ==========================================
+   LISTA DE DEPARTAMENTOS
+   ========================================== */
+ul {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+/* Estilo para los elementos que vayas a agregar con JS */
+ul li {
+    background-color: var(--card-bg);
+    margin-bottom: 10px;
+    padding: 14px 20px;
+    border-radius: var(--border-radius);
+    border-left: 5px solid var(--primary-pink); /* Detalle rosa al lateral */
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+    font-weight: 500;
+    transition: transform 0.2s ease;
+    animation: fadeIn 0.4s ease forwards;
+}
+
+ul li:hover {
+    transform: translateX(5px); /* Se mueve ligeramente a la derecha */
+    background-color: #fffcfd;
+}
+
+/* Animación sutil cuando aparezcan los departamentos */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   CONTENEDOR DE TARJETAS (Modificación del UL)
+   ========================================== */
+   #contenedor-departamentos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+    width: 100%;
+    max-width: 1000px; /* Ampliamos el ancho para que quepan varias columnas */
+    margin: 0 auto;
+    list-style: none;
+}
+
+/* Modificación del MAIN para que use todo el espacio disponible */
+main {
+    width: 100%;
+    max-width: 1000px;
+}
+
+/* ==========================================
+   ESTILO DE LA TARJETA (Cada Departamento)
+   ========================================== */
+#contenedor-departamentos li {
+    background: var(--card-bg);
+    border: 1px solid rgba(255, 183, 197, 0.3);
+    border-radius: var(--border-radius);
+    padding: 24px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 6px 16px rgba(255, 183, 197, 0.15);
+    transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    animation: tarjetaAparecer 0.5s ease forwards;
+    
+    /* Centrado de contenido dentro de la tarjeta */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Efecto Hover en la Tarjeta */
+#contenedor-departamentos li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 24px rgba(255, 183, 197, 0.35);
+    border-color: var(--primary-pink);
+}
+
+/* Detalle decorativo: Una línea rosa sutil arriba de la tarjeta */
+#contenedor-departamentos li::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--primary-pink), var(--dark-pink));
+}
+
+/* Estilo para el nombre del departamento (Suponiendo que usas texto o un h3 dentro del li) */
+#contenedor-departamentos li h3,
+#contenedor-departamentos li .nombre-dep {
+    font-size: 1.2rem;
+    color: var(--text-color);
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+/* Un subtítulo o dato extra opcional (por ejemplo, región o ID) */
+#contenedor-departamentos li span,
+#contenedor-departamentos li .detalle-dep {
+    font-size: 0.85rem;
+    color: #bfaab0;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Icono o Inicial Decorativa (Opcional, un círculo rosa con la primera letra) */
+#contenedor-departamentos li .inicial {
+    width: 45px;
+    height: 45px;
+    background-color: #fff0f2;
+    color: var(--dark-pink);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.1rem;
+    margin-bottom: 12px;
+    border: 1px dashed var(--primary-pink);
+}
+
+/* Animación de entrada más suave para las tarjetas */
+@keyframes tarjetaAparecer {
+    from {
+        opacity: 0;
+        transform: translateY(20px) scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
